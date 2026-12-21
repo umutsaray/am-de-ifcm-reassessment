@@ -44,3 +44,7 @@ The primary across-dataset Friedman p-values (6 blocks, 9 configurations) are 0.
 ## Parameter sensitivity of the success-rate rule (v1.1.0)
 
 `scripts/07_parameter_sensitivity.py` was run with 30 seeds on all six datasets (1620 runs, all with exactly 5000 evaluations). The default setting (w = 5, c = 1.22) reproduced the archived AM-DE-IFCM objective values of `runs_all.csv` to within 3e-12. All 54 setting-dataset combinations lowered mean J relative to fixed-F DE-IFCM; 53 were significant after Holm correction (exception: w = 10, c = 1.1 on Dermatology, p_Holm = 0.054).
+
+## Supervised reference and SHAP (v1.2.0)
+
+`scripts/08_supervised_shap.py` recomputes the IFCM, k-means and AM-DE-IFCM cluster labels with `src.runner`; every AM-DE-IFCM run is asserted to reproduce the archived pre-refinement objective (tolerance 1e-6) before its labels are explained. Random forests use fixed random_state, so the outputs in results/supervised_shap/ are deterministic for the pinned package versions.
