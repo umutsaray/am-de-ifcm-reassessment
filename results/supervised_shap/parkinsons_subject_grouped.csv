@@ -1,0 +1,6 @@
+target,cv,n_subjects,subject_majority,accuracy,accuracy_sd,macro_f1,macro_f1_sd,runs
+Diagnosis,subject-grouped,32,0.75,0.7714073209422048,0.10038947082133438,0.6033454658348011,0.17935801452315644,
+IFCM clusters (surrogate fidelity),subject-grouped,32,,0.9402831402831403,,,,1.0
+K-Means clusters (surrogate fidelity),subject-grouped,32,,0.9711471861471862,,,,1.0
+AM-DE-IFCM clusters (surrogate fidelity),subject-grouped,32,,0.9322193412156693,,,,30.0
+IFCM: subjects whose recordings fall in >1 cluster,-,32,,0.40625,,,,
