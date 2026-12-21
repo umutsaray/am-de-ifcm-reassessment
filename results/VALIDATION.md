@@ -1,0 +1,42 @@
+# Release validation
+
+| Check | Outcome |
+|---|---|
+| Isolated Python environment, six shape tests, three fixed-F trajectory tests and archived budget audit | 10 passed |
+| Imported checkpoint rows compared to source at float round-trip precision, including every numeric field | 1,350 rows, zero numeric discrepancies |
+| Imported adaptive window rows | 13,680 rows, exact values |
+| Holm-significant tests, original three datasets | A 4/48, B 4/36, C 6/12 |
+| Holm-significant tests, added three datasets | A 12/48, B 4/36, C 8/12 |
+| Public source feature matrices, compared to analysis inputs | Six of six identical |
+| Independent rerun sample | Three different datasets, configurations and seeds. Random selection seed 20261221. Every final objective and complete integer label array matched the archived run exactly |
+
+| Dataset | Configuration | Seed | Exact final objective |
+|---|---|---:|---:|
+| Breast Cancer Wisconsin | AM-DE-IFCM+H | 15 | 8178.946753885685 |
+| Dermatology | AM-DE-IFCM | 7 | 2223.4497554493773 |
+| Heart Disease (Cleveland) | DE-IFCM | 4 | 1441.9235570903552 |
+
+The budget audit also checks the historical baseline archive (1,440 optimizer runs across all six datasets). The full 1,350-run experiment was not repeated for release packaging.
+
+## Family D and manuscript mapping
+
+Each of the 12 contrasts uses 30 matched seeds. Both Holm-adjusted contrasts are significant on every dataset at 0.05. For AM-DE-IFCM versus PSO-IFCM, the direction of the mean J difference agrees on all six datasets. The following comparison preserves the numerical discrepancies with the first manuscript draft. These were traced to a transcription error in that draft; the submitted manuscript reports the reproduced values below (Breast Cancer 2.1e-4, CKD 2.2e-5, Parkinsons 8.2e-3).
+
+| Dataset | AM mean J relative to PSO | Reproduced Holm p | Manuscript Holm p | Numerical agreement |
+|---|---|---:|---:|---|
+| Breast Cancer Wisconsin | higher | 0.000205153 | 0.000071 | differs |
+| Chronic Kidney Disease (corrected) | lower | 0.0000216302 | <0.00001 | exceeds reported bound |
+| Parkinsons | higher | 0.00821674 | 0.0071 | differs |
+| Heart Disease (Cleveland) | lower | 0.00000346880 | <0.00001 | within bound |
+| New-Thyroid | higher | 0.00000470684 | <0.0001 | within bound |
+| Dermatology | lower | 0.00000575720 | <0.00001 | within bound |
+
+The primary across-dataset Friedman p-values (6 blocks, 9 configurations) are 0.433470 for accuracy and 0.365823 for ARI. These round to 0.43 and 0.37. The complete unrounded Family D outputs include both adaptive methods and are in results/statistics/family_D.csv.
+
+## Independent check (Claude, separate environment)
+
+- Python 3.12 with the pinned requirements; pytest 10/10 passed. The three added datasets were rebuilt from UCI files with matching SHA-256 values; the original three used the archived working matrices (the UCI host was not reachable from this environment).
+- Five further runs not used above were re-executed and matched `runs_all.csv` with zero difference in accuracy, ARI, NMI, J, final F and override counts: Dermatology/PSO-IFCM/3, New-Thyroid/AM-DE-IFCM+D/11, Heart Disease (Cleveland)/AM-DE-IFCM+D-Refined/20, Breast Cancer Wisconsin/AM-DE-IFCM/5, Parkinsons/AM-DE-IFCM+H/21.
+- `scripts/03_statistics.py` output was byte-identical to `results/statistics/`. Tables 3 and 4 and every Family A/B/C/D value quoted in the manuscript were checked against these files.
+- `scripts/05_figures.py` reproduces Figures 1–3 from the archived tables.
+- `scripts/06_sensitivity.py` reproduces the independent preprocessing sensitivity replication of Section 4.6 run for run (spot checks on five runs agree to within 4e-13 in J); the archived 990 runs are in `results/sensitivity/`.
