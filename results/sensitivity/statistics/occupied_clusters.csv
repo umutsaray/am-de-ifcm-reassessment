@@ -1,0 +1,34 @@
+dataset,algorithm,min,median,max
+Dermatology,AM-DE-IFCM,6,6.0,6
+Dermatology,AM-DE-IFCM+D,6,6.0,6
+Dermatology,AM-DE-IFCM+D-Refined,2,4.0,4
+Dermatology,AM-DE-IFCM+H,6,6.0,6
+Dermatology,DE-IFCM,6,6.0,6
+Dermatology,DE-IFCM-Refined,2,4.0,4
+Dermatology,FCM,2,2.0,4
+Dermatology,IFCM,2,2.0,4
+Dermatology,K-Means,6,6.0,6
+Dermatology,PSO-IFCM,5,6.0,6
+Dermatology,PSO-IFCM-Refined,2,4.0,6
+Heart Disease (Cleveland),AM-DE-IFCM,2,2.0,2
+Heart Disease (Cleveland),AM-DE-IFCM+D,2,2.0,2
+Heart Disease (Cleveland),AM-DE-IFCM+D-Refined,2,2.0,2
+Heart Disease (Cleveland),AM-DE-IFCM+H,2,2.0,2
+Heart Disease (Cleveland),DE-IFCM,2,2.0,2
+Heart Disease (Cleveland),DE-IFCM-Refined,2,2.0,2
+Heart Disease (Cleveland),FCM,2,2.0,2
+Heart Disease (Cleveland),IFCM,2,2.0,2
+Heart Disease (Cleveland),K-Means,2,2.0,2
+Heart Disease (Cleveland),PSO-IFCM,2,2.0,2
+Heart Disease (Cleveland),PSO-IFCM-Refined,2,2.0,2
+New-Thyroid,AM-DE-IFCM,3,3.0,3
+New-Thyroid,AM-DE-IFCM+D,3,3.0,3
+New-Thyroid,AM-DE-IFCM+D-Refined,3,3.0,3
+New-Thyroid,AM-DE-IFCM+H,3,3.0,3
+New-Thyroid,DE-IFCM,3,3.0,3
+New-Thyroid,DE-IFCM-Refined,3,3.0,3
+New-Thyroid,FCM,3,3.0,3
+New-Thyroid,IFCM,3,3.0,3
+New-Thyroid,K-Means,3,3.0,3
+New-Thyroid,PSO-IFCM,3,3.0,3
+New-Thyroid,PSO-IFCM-Refined,3,3.0,3

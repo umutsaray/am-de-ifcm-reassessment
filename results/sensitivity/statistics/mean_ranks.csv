@@ -1,0 +1,55 @@
+dataset,metric,algorithm,mean_rank
+Heart Disease (Cleveland),accuracy,AM-DE-IFCM+D,7.85
+Heart Disease (Cleveland),accuracy,AM-DE-IFCM+D-Refined,3.05
+Heart Disease (Cleveland),accuracy,DE-IFCM,7.8
+Heart Disease (Cleveland),accuracy,DE-IFCM-Refined,3.15
+Heart Disease (Cleveland),accuracy,FCM,3.183333333333333
+Heart Disease (Cleveland),accuracy,IFCM,3.5
+Heart Disease (Cleveland),accuracy,K-Means,6.05
+Heart Disease (Cleveland),accuracy,PSO-IFCM,7.366666666666666
+Heart Disease (Cleveland),accuracy,PSO-IFCM-Refined,3.05
+Heart Disease (Cleveland),adjusted_rand,AM-DE-IFCM+D,7.866666666666666
+Heart Disease (Cleveland),adjusted_rand,AM-DE-IFCM+D-Refined,3.066666666666667
+Heart Disease (Cleveland),adjusted_rand,DE-IFCM,7.8
+Heart Disease (Cleveland),adjusted_rand,DE-IFCM-Refined,3.15
+Heart Disease (Cleveland),adjusted_rand,FCM,3.2
+Heart Disease (Cleveland),adjusted_rand,IFCM,3.5166666666666666
+Heart Disease (Cleveland),adjusted_rand,K-Means,6.066666666666666
+Heart Disease (Cleveland),adjusted_rand,PSO-IFCM,7.266666666666667
+Heart Disease (Cleveland),adjusted_rand,PSO-IFCM-Refined,3.066666666666667
+New-Thyroid,accuracy,AM-DE-IFCM+D,6.6
+New-Thyroid,accuracy,AM-DE-IFCM+D-Refined,2.5166666666666666
+New-Thyroid,accuracy,DE-IFCM,8.283333333333333
+New-Thyroid,accuracy,DE-IFCM-Refined,2.5166666666666666
+New-Thyroid,accuracy,FCM,5.75
+New-Thyroid,accuracy,IFCM,2.8
+New-Thyroid,accuracy,K-Means,7.966666666666667
+New-Thyroid,accuracy,PSO-IFCM,6.05
+New-Thyroid,accuracy,PSO-IFCM-Refined,2.5166666666666666
+New-Thyroid,adjusted_rand,AM-DE-IFCM+D,6.55
+New-Thyroid,adjusted_rand,AM-DE-IFCM+D-Refined,2.5166666666666666
+New-Thyroid,adjusted_rand,DE-IFCM,8.283333333333333
+New-Thyroid,adjusted_rand,DE-IFCM-Refined,2.5166666666666666
+New-Thyroid,adjusted_rand,FCM,5.766666666666667
+New-Thyroid,adjusted_rand,IFCM,2.8
+New-Thyroid,adjusted_rand,K-Means,7.966666666666667
+New-Thyroid,adjusted_rand,PSO-IFCM,6.083333333333333
+New-Thyroid,adjusted_rand,PSO-IFCM-Refined,2.5166666666666666
+Dermatology,accuracy,AM-DE-IFCM+D,3.6666666666666665
+Dermatology,accuracy,AM-DE-IFCM+D-Refined,5.633333333333334
+Dermatology,accuracy,DE-IFCM,4.616666666666666
+Dermatology,accuracy,DE-IFCM-Refined,5.4
+Dermatology,accuracy,FCM,8.233333333333333
+Dermatology,accuracy,IFCM,8.016666666666667
+Dermatology,accuracy,K-Means,2.1333333333333333
+Dermatology,accuracy,PSO-IFCM,2.533333333333333
+Dermatology,accuracy,PSO-IFCM-Refined,4.766666666666667
+Dermatology,adjusted_rand,AM-DE-IFCM+D,3.6333333333333333
+Dermatology,adjusted_rand,AM-DE-IFCM+D-Refined,5.516666666666667
+Dermatology,adjusted_rand,DE-IFCM,4.866666666666666
+Dermatology,adjusted_rand,DE-IFCM-Refined,5.233333333333333
+Dermatology,adjusted_rand,FCM,8.233333333333333
+Dermatology,adjusted_rand,IFCM,8.066666666666666
+Dermatology,adjusted_rand,K-Means,1.6666666666666667
+Dermatology,adjusted_rand,PSO-IFCM,3.033333333333333
+Dermatology,adjusted_rand,PSO-IFCM-Refined,4.75
