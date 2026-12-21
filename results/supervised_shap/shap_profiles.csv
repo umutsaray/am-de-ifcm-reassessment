@@ -1,0 +1,589 @@
+dataset,model,feature,importance
+Breast Cancer Wisconsin,Diagnosis (RF),radius_mean,0.02937408545885846
+Breast Cancer Wisconsin,Diagnosis (RF),texture_mean,0.021000728373262705
+Breast Cancer Wisconsin,Diagnosis (RF),perimeter_mean,0.03652723103347418
+Breast Cancer Wisconsin,Diagnosis (RF),area_mean,0.042842222563149304
+Breast Cancer Wisconsin,Diagnosis (RF),smoothness_mean,0.005736945654701245
+Breast Cancer Wisconsin,Diagnosis (RF),compactness_mean,0.00858397169005704
+Breast Cancer Wisconsin,Diagnosis (RF),concavity_mean,0.05225952306439873
+Breast Cancer Wisconsin,Diagnosis (RF),concave points_mean,0.09716413560262768
+Breast Cancer Wisconsin,Diagnosis (RF),symmetry_mean,0.002757029575129564
+Breast Cancer Wisconsin,Diagnosis (RF),fractal_dimension_mean,0.0021654956174239903
+Breast Cancer Wisconsin,Diagnosis (RF),radius_se,0.015743563834707035
+Breast Cancer Wisconsin,Diagnosis (RF),texture_se,0.0029268242628286674
+Breast Cancer Wisconsin,Diagnosis (RF),perimeter_se,0.01596162863542994
+Breast Cancer Wisconsin,Diagnosis (RF),area_se,0.04278985050137948
+Breast Cancer Wisconsin,Diagnosis (RF),smoothness_se,0.0026934495020369785
+Breast Cancer Wisconsin,Diagnosis (RF),compactness_se,0.004421405924840313
+Breast Cancer Wisconsin,Diagnosis (RF),concavity_se,0.003602309501505801
+Breast Cancer Wisconsin,Diagnosis (RF),concave points_se,0.0025769540112341284
+Breast Cancer Wisconsin,Diagnosis (RF),symmetry_se,0.0038496481501599867
+Breast Cancer Wisconsin,Diagnosis (RF),fractal_dimension_se,0.0038972444342310897
+Breast Cancer Wisconsin,Diagnosis (RF),radius_worst,0.1140110998014361
+Breast Cancer Wisconsin,Diagnosis (RF),texture_worst,0.031220116381357972
+Breast Cancer Wisconsin,Diagnosis (RF),perimeter_worst,0.12349614272563347
+Breast Cancer Wisconsin,Diagnosis (RF),area_worst,0.11573701205224109
+Breast Cancer Wisconsin,Diagnosis (RF),smoothness_worst,0.016754750921139903
+Breast Cancer Wisconsin,Diagnosis (RF),compactness_worst,0.014295904912787271
+Breast Cancer Wisconsin,Diagnosis (RF),concavity_worst,0.05088308887166915
+Breast Cancer Wisconsin,Diagnosis (RF),concave points_worst,0.12000885033872793
+Breast Cancer Wisconsin,Diagnosis (RF),symmetry_worst,0.011483954777797619
+Breast Cancer Wisconsin,Diagnosis (RF),fractal_dimension_worst,0.0052348318257734675
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),radius_mean,0.016495180058054563
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),texture_mean,0.0017501617215878915
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),perimeter_mean,0.022081406587672478
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),area_mean,0.016269351130788177
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),smoothness_mean,0.0032129841214843346
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),compactness_mean,0.05774491231664696
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),concavity_mean,0.20887032546415593
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),concave points_mean,0.1371021273327975
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),symmetry_mean,0.006439047304848229
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),fractal_dimension_mean,0.005072180114744457
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),radius_se,0.015305075118867667
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),texture_se,0.002587618379079894
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),perimeter_se,0.019222018515644868
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),area_se,0.031825114089935026
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),smoothness_se,0.0017691513987367988
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),compactness_se,0.010838837221291607
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),concavity_se,0.01615423745665216
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),concave points_se,0.010039953152679026
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),symmetry_se,0.0013645283652809499
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),fractal_dimension_se,0.006998536726633223
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),radius_worst,0.04036657900795565
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),texture_worst,0.0027049419850614102
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),perimeter_worst,0.06962302777522575
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),area_worst,0.04036762472781522
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),smoothness_worst,0.004358303931709555
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),compactness_worst,0.0385925633289285
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),concavity_worst,0.07621391737036502
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),concave points_worst,0.11590388189597488
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),symmetry_worst,0.006510315821032918
+Breast Cancer Wisconsin,IFCM clusters (surrogate RF),fractal_dimension_worst,0.014216097578349306
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),radius_mean,0.017159034254581
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),texture_mean,0.002264852722599653
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),perimeter_mean,0.03092788956248838
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),area_mean,0.01918056980385097
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),smoothness_mean,0.005325104423292293
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),compactness_mean,0.05408867024032918
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),concavity_mean,0.17089704238964612
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),concave points_mean,0.15538695374632033
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),symmetry_mean,0.008344945975817489
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),fractal_dimension_mean,0.005486109394942741
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),radius_se,0.019576785360657222
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),texture_se,0.00359878274145159
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),perimeter_se,0.030694967127416563
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),area_se,0.04558492968433749
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),smoothness_se,0.002339411116178008
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),compactness_se,0.011745016131165067
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),concavity_se,0.014213059887136115
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),concave points_se,0.010884069251631516
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),symmetry_se,0.003183889952133523
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),fractal_dimension_se,0.00662082838689795
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),radius_worst,0.040964694979932825
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),texture_worst,0.0023826060764382925
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),perimeter_worst,0.0787818137322
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),area_worst,0.04208828983042044
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),smoothness_worst,0.0031293341988784546
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),compactness_worst,0.03438747699278249
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),concavity_worst,0.059705657586749034
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),concave points_worst,0.10087066552519083
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),symmetry_worst,0.008265109045453679
+Breast Cancer Wisconsin,K-Means clusters (surrogate RF),fractal_dimension_worst,0.011921439879080918
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),radius_mean,0.019557065200177873
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),texture_mean,0.002757596534424229
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),perimeter_mean,0.030765014612136918
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),area_mean,0.018588509752840918
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),smoothness_mean,0.0066385226182237465
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),compactness_mean,0.06833465935893178
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),concavity_mean,0.18167406506494624
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),concave points_mean,0.13772124079425163
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),symmetry_mean,0.008170440814758533
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),fractal_dimension_mean,0.0057995159868406004
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),radius_se,0.015196318754149047
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),texture_se,0.0027655335680226564
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),perimeter_se,0.018615780180144995
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),area_se,0.03127048770104072
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),smoothness_se,0.0021636895997485914
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),compactness_se,0.012536543876537685
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),concavity_se,0.015377557422745023
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),concave points_se,0.01070985579587518
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),symmetry_se,0.0021951731332674534
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),fractal_dimension_se,0.007266369165290498
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),radius_worst,0.04104341179828708
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),texture_worst,0.003482802394933797
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),perimeter_worst,0.07532217903436336
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),area_worst,0.03954793061132604
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),smoothness_worst,0.005795705608279135
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),compactness_worst,0.04000700381687907
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),concavity_worst,0.06524371602211577
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),concave points_worst,0.10965721791345331
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),symmetry_worst,0.007302395270751606
+Breast Cancer Wisconsin,AM-DE-IFCM clusters (surrogate RF),fractal_dimension_worst,0.014493697595256483
+Chronic Kidney Disease (corrected),Diagnosis (RF),age,0.007457357677812846
+Chronic Kidney Disease (corrected),Diagnosis (RF),bp,0.01101204188965045
+Chronic Kidney Disease (corrected),Diagnosis (RF),sg,0.1297815992464633
+Chronic Kidney Disease (corrected),Diagnosis (RF),al,0.07874513213291186
+Chronic Kidney Disease (corrected),Diagnosis (RF),su,0.005054238380929503
+Chronic Kidney Disease (corrected),Diagnosis (RF),bgr,0.024496464498854217
+Chronic Kidney Disease (corrected),Diagnosis (RF),bu,0.021052367767160823
+Chronic Kidney Disease (corrected),Diagnosis (RF),sc,0.11036604615824414
+Chronic Kidney Disease (corrected),Diagnosis (RF),sod,0.019821647330040958
+Chronic Kidney Disease (corrected),Diagnosis (RF),pot,0.00450016161326308
+Chronic Kidney Disease (corrected),Diagnosis (RF),hemo,0.1553110952486682
+Chronic Kidney Disease (corrected),Diagnosis (RF),pcv,0.10958088542061105
+Chronic Kidney Disease (corrected),Diagnosis (RF),wc,0.0032272948394111234
+Chronic Kidney Disease (corrected),Diagnosis (RF),rc,0.07018334666576546
+Chronic Kidney Disease (corrected),Diagnosis (RF),rbc_abnormal,0.0032957920769057553
+Chronic Kidney Disease (corrected),Diagnosis (RF),rbc_normal,0.0032557130870289703
+Chronic Kidney Disease (corrected),Diagnosis (RF),pc_abnormal,0.006591053628727315
+Chronic Kidney Disease (corrected),Diagnosis (RF),pc_normal,0.007274983701491724
+Chronic Kidney Disease (corrected),Diagnosis (RF),pcc_notpresent,0.0005182942205685979
+Chronic Kidney Disease (corrected),Diagnosis (RF),pcc_present,0.0006912074126553783
+Chronic Kidney Disease (corrected),Diagnosis (RF),ba_notpresent,0.00012863342208681576
+Chronic Kidney Disease (corrected),Diagnosis (RF),ba_present,0.00023361396438833666
+Chronic Kidney Disease (corrected),Diagnosis (RF),htn_no,0.05484413916497957
+Chronic Kidney Disease (corrected),Diagnosis (RF),htn_yes,0.05039952036007186
+Chronic Kidney Disease (corrected),Diagnosis (RF),dm_no,0.04250553040203736
+Chronic Kidney Disease (corrected),Diagnosis (RF),dm_yes,0.04070799396168396
+Chronic Kidney Disease (corrected),Diagnosis (RF),cad_no,0.00013151377447153574
+Chronic Kidney Disease (corrected),Diagnosis (RF),cad_yes,1.8100902196467514e-05
+Chronic Kidney Disease (corrected),Diagnosis (RF),appet_good,0.009453230036442165
+Chronic Kidney Disease (corrected),Diagnosis (RF),appet_poor,0.010456575981618308
+Chronic Kidney Disease (corrected),Diagnosis (RF),pe_no,0.007565643279824927
+Chronic Kidney Disease (corrected),Diagnosis (RF),pe_yes,0.007296826400786248
+Chronic Kidney Disease (corrected),Diagnosis (RF),ane_no,0.0017439258556177096
+Chronic Kidney Disease (corrected),Diagnosis (RF),ane_yes,0.0022980294966298558
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),age,0.02981823601723686
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),bp,0.01352818320398048
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),sg,0.052240966189255056
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),al,0.05992743419750177
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),su,0.011704680694011739
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),bgr,0.050734102321091684
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),bu,0.05594976492301258
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),sc,0.08773180442018816
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),sod,0.020678409461479606
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pot,0.009698937683309122
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),hemo,0.11123656509566554
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pcv,0.10436345750565433
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),wc,0.006011806508931616
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),rc,0.03328143182897172
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),rbc_abnormal,0.003682622350352867
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),rbc_normal,0.0038808821473377544
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pc_abnormal,0.011924471708928606
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pc_normal,0.012507386989329065
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pcc_notpresent,0.0058994147215456665
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pcc_present,0.004029932088272931
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),ba_notpresent,0.001360816659825491
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),ba_present,0.000929795148994191
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),htn_no,0.08195300014225486
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),htn_yes,0.07996581695016643
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),dm_no,0.056953314811901905
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),dm_yes,0.057125631922589175
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),cad_no,0.003271404077779217
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),cad_yes,0.0022846915667500663
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),appet_good,0.005742828833248886
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),appet_poor,0.005241976845144597
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pe_no,0.004346836068003049
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),pe_yes,0.002960467403770233
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),ane_no,0.004577153383235912
+Chronic Kidney Disease (corrected),IFCM clusters (surrogate RF),ane_yes,0.0044557761302786835
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),age,0.035387265580450515
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),bp,0.011702957152160175
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),sg,0.035239307833636505
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),al,0.05578418427928915
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),su,0.017454596038731576
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),bgr,0.05145298312644017
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),bu,0.059478687646591755
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),sc,0.09683438054289405
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),sod,0.021080745740010072
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pot,0.011290098539130133
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),hemo,0.09986195228605281
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pcv,0.09149755450718405
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),wc,0.004266909374194964
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),rc,0.03598347440402391
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),rbc_abnormal,0.002999451847408746
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),rbc_normal,0.004070421832677238
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pc_abnormal,0.011942584142215093
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pc_normal,0.014146411997559559
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pcc_notpresent,0.004810260528412262
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pcc_present,0.004518951260188951
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),ba_notpresent,0.0018031604564724888
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),ba_present,0.0011539196495087278
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),htn_no,0.09677048762585301
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),htn_yes,0.08266558383188632
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),dm_no,0.055938157298132826
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),dm_yes,0.05656660726078328
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),cad_no,0.002949107287328005
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),cad_yes,0.0018531445251187344
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),appet_good,0.008093416017772264
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),appet_poor,0.007610383953187611
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pe_no,0.0030517752140106534
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),pe_yes,0.0028843158410146487
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),ane_no,0.004194253250074046
+Chronic Kidney Disease (corrected),K-Means clusters (surrogate RF),ane_yes,0.004662509129605697
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),age,0.03241001612220391
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),bp,0.01654821154867235
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),sg,0.06225979110614723
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),al,0.07749353326709975
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),su,0.010483692496912972
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),bgr,0.035211314751037136
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),bu,0.06022782222722151
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),sc,0.09349786209603034
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),sod,0.021849672738097545
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pot,0.008403503238091446
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),hemo,0.12832084779440386
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pcv,0.10656202071404121
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),wc,0.008593431394247815
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),rc,0.0384494491875419
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),rbc_abnormal,0.005481025709371497
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),rbc_normal,0.005669260103610408
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pc_abnormal,0.012143772845038847
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pc_normal,0.012830513645124051
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pcc_notpresent,0.0037617467342324616
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pcc_present,0.00325387395783075
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),ba_notpresent,0.0013543487522069192
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),ba_present,0.0012512736202068377
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),htn_no,0.06968134999029155
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),htn_yes,0.06440201129988654
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),dm_no,0.041044674716838696
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),dm_yes,0.04106357247504226
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),cad_no,0.0025093754631153103
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),cad_yes,0.002342976934430628
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),appet_good,0.006026869862094454
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),appet_poor,0.005850224270327488
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pe_no,0.006242697693243349
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),pe_yes,0.00551297069209652
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),ane_no,0.00469445955889619
+Chronic Kidney Disease (corrected),AM-DE-IFCM clusters (surrogate RF),ane_yes,0.004571832994366226
+Parkinsons,Diagnosis (RF),MDVP:Fo(Hz),0.08156534706481898
+Parkinsons,Diagnosis (RF),MDVP:Fhi(Hz),0.05379359354376833
+Parkinsons,Diagnosis (RF),MDVP:Flo(Hz),0.040727062991998596
+Parkinsons,Diagnosis (RF),MDVP:Jitter(%),0.010145799926464336
+Parkinsons,Diagnosis (RF),MDVP:Jitter(Abs),0.02132842167531856
+Parkinsons,Diagnosis (RF),MDVP:RAP,0.051305677786107944
+Parkinsons,Diagnosis (RF),MDVP:PPQ,0.019255235636324877
+Parkinsons,Diagnosis (RF),Jitter:DDP,0.03992441615199912
+Parkinsons,Diagnosis (RF),MDVP:Shimmer,0.02055660466192264
+Parkinsons,Diagnosis (RF),MDVP:Shimmer(dB),0.03307407949397132
+Parkinsons,Diagnosis (RF),Shimmer:APQ3,0.015283156299362817
+Parkinsons,Diagnosis (RF),Shimmer:APQ5,0.041352892433598167
+Parkinsons,Diagnosis (RF),MDVP:APQ,0.05347732955864459
+Parkinsons,Diagnosis (RF),Shimmer:DDA,0.015834071552030246
+Parkinsons,Diagnosis (RF),NHR,0.026095007473468452
+Parkinsons,Diagnosis (RF),HNR,0.013879379398345576
+Parkinsons,Diagnosis (RF),RPDE,0.014982150956935857
+Parkinsons,Diagnosis (RF),DFA,0.029100455690558247
+Parkinsons,Diagnosis (RF),spread1,0.14204607492484222
+Parkinsons,Diagnosis (RF),spread2,0.07896651378181889
+Parkinsons,Diagnosis (RF),D2,0.04275933407887753
+Parkinsons,Diagnosis (RF),PPE,0.15454739491882263
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Fo(Hz),0.009173666118478236
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Fhi(Hz),0.007076176804698127
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Flo(Hz),0.003223145977613717
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Jitter(%),0.037221291021096156
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Jitter(Abs),0.03374364317165008
+Parkinsons,IFCM clusters (surrogate RF),MDVP:RAP,0.025668321810514046
+Parkinsons,IFCM clusters (surrogate RF),MDVP:PPQ,0.038578402667280916
+Parkinsons,IFCM clusters (surrogate RF),Jitter:DDP,0.020514855545827642
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Shimmer,0.1278725037899349
+Parkinsons,IFCM clusters (surrogate RF),MDVP:Shimmer(dB),0.15386665073589437
+Parkinsons,IFCM clusters (surrogate RF),Shimmer:APQ3,0.062270659129745665
+Parkinsons,IFCM clusters (surrogate RF),Shimmer:APQ5,0.08769575394304818
+Parkinsons,IFCM clusters (surrogate RF),MDVP:APQ,0.12050260460610279
+Parkinsons,IFCM clusters (surrogate RF),Shimmer:DDA,0.06305457530279132
+Parkinsons,IFCM clusters (surrogate RF),NHR,0.017109680434660393
+Parkinsons,IFCM clusters (surrogate RF),HNR,0.029237736529260157
+Parkinsons,IFCM clusters (surrogate RF),RPDE,0.012051845711356732
+Parkinsons,IFCM clusters (surrogate RF),DFA,0.006804949839900716
+Parkinsons,IFCM clusters (surrogate RF),spread1,0.06603453342285837
+Parkinsons,IFCM clusters (surrogate RF),spread2,0.025784607172126748
+Parkinsons,IFCM clusters (surrogate RF),D2,0.004460055515085124
+Parkinsons,IFCM clusters (surrogate RF),PPE,0.04805434075007551
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Fo(Hz),0.00929138118119858
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Fhi(Hz),0.00728518979689297
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Flo(Hz),0.005081475894267972
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Jitter(%),0.03877609942706636
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Jitter(Abs),0.016114535012403272
+Parkinsons,K-Means clusters (surrogate RF),MDVP:RAP,0.03416722027725222
+Parkinsons,K-Means clusters (surrogate RF),MDVP:PPQ,0.07192280690913576
+Parkinsons,K-Means clusters (surrogate RF),Jitter:DDP,0.03487986545924289
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Shimmer,0.1260459464914512
+Parkinsons,K-Means clusters (surrogate RF),MDVP:Shimmer(dB),0.15003370432273855
+Parkinsons,K-Means clusters (surrogate RF),Shimmer:APQ3,0.09583283200579475
+Parkinsons,K-Means clusters (surrogate RF),Shimmer:APQ5,0.09152848459614003
+Parkinsons,K-Means clusters (surrogate RF),MDVP:APQ,0.03629069124980451
+Parkinsons,K-Means clusters (surrogate RF),Shimmer:DDA,0.09514897288084181
+Parkinsons,K-Means clusters (surrogate RF),NHR,0.040344153033384
+Parkinsons,K-Means clusters (surrogate RF),HNR,0.0707262375665305
+Parkinsons,K-Means clusters (surrogate RF),RPDE,0.0031029274461919446
+Parkinsons,K-Means clusters (surrogate RF),DFA,0.005782576632857173
+Parkinsons,K-Means clusters (surrogate RF),spread1,0.017493832134290985
+Parkinsons,K-Means clusters (surrogate RF),spread2,0.009436724113931422
+Parkinsons,K-Means clusters (surrogate RF),D2,0.021709914368485194
+Parkinsons,K-Means clusters (surrogate RF),PPE,0.019004429200097785
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Fo(Hz),0.013642168899873842
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Fhi(Hz),0.010923307528547258
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Flo(Hz),0.002531572149693987
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Jitter(%),0.03377218953698792
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Jitter(Abs),0.042044948820009094
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:RAP,0.024630175879856202
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:PPQ,0.044039990464719805
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),Jitter:DDP,0.02596142329813944
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Shimmer,0.11086833265451947
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:Shimmer(dB),0.13370584292075502
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),Shimmer:APQ3,0.060586378899728524
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),Shimmer:APQ5,0.10458356650486587
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),MDVP:APQ,0.11787121426120822
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),Shimmer:DDA,0.06652413679388991
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),NHR,0.026737898376961434
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),HNR,0.04438016346252107
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),RPDE,0.017842521464197663
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),DFA,0.006598117599183052
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),spread1,0.05551680401461282
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),spread2,0.01515901875204135
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),D2,0.004642689326271258
+Parkinsons,AM-DE-IFCM clusters (surrogate RF),PPE,0.03743753839141688
+Heart Disease (Cleveland),Diagnosis (RF),age,0.043046193548403194
+Heart Disease (Cleveland),Diagnosis (RF),trestbps,0.027621524155231246
+Heart Disease (Cleveland),Diagnosis (RF),chol,0.032098049456180625
+Heart Disease (Cleveland),Diagnosis (RF),thalach,0.06827453499922398
+Heart Disease (Cleveland),Diagnosis (RF),oldpeak,0.08028675592589407
+Heart Disease (Cleveland),Diagnosis (RF),ca,0.15148537559780184
+Heart Disease (Cleveland),Diagnosis (RF),sex,0.04220475300327247
+Heart Disease (Cleveland),Diagnosis (RF),fbs,0.00494697300005765
+Heart Disease (Cleveland),Diagnosis (RF),exang,0.05274616869728732
+Heart Disease (Cleveland),Diagnosis (RF),cp_1.0,0.007009747044267131
+Heart Disease (Cleveland),Diagnosis (RF),cp_2.0,0.0058796984248762245
+Heart Disease (Cleveland),Diagnosis (RF),cp_3.0,0.028826152302736784
+Heart Disease (Cleveland),Diagnosis (RF),cp_4.0,0.12459711567098657
+Heart Disease (Cleveland),Diagnosis (RF),restecg_0.0,0.016106911879575053
+Heart Disease (Cleveland),Diagnosis (RF),restecg_1.0,0.00034437370979540987
+Heart Disease (Cleveland),Diagnosis (RF),restecg_2.0,0.01516994016085535
+Heart Disease (Cleveland),Diagnosis (RF),slope_1.0,0.04938121707463132
+Heart Disease (Cleveland),Diagnosis (RF),slope_2.0,0.036174028484836696
+Heart Disease (Cleveland),Diagnosis (RF),slope_3.0,0.002355341430075998
+Heart Disease (Cleveland),Diagnosis (RF),thal_3.0,0.11301779478847057
+Heart Disease (Cleveland),Diagnosis (RF),thal_6.0,0.0020641679818251706
+Heart Disease (Cleveland),Diagnosis (RF),thal_7.0,0.09636318266371519
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),age,0.14311451595903624
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),trestbps,0.03399635870160741
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),chol,0.026599343900161446
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),thalach,0.19460576094413057
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),oldpeak,0.12085240313650203
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),ca,0.11318788331530152
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),sex,0.00407673343769931
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),fbs,0.0031173497387956294
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),exang,0.04870646655788092
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),cp_1.0,0.004136580009423408
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),cp_2.0,0.023973110446208094
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),cp_3.0,0.00681143305107729
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),cp_4.0,0.03716240612494044
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),restecg_0.0,0.030220178395903248
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),restecg_1.0,0.00035263945090405267
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),restecg_2.0,0.025801915107959778
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),slope_1.0,0.06624138498684431
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),slope_2.0,0.05159614222928014
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),slope_3.0,0.0014642812771656218
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),thal_3.0,0.039395554141262945
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),thal_6.0,0.002078096427736483
+Heart Disease (Cleveland),IFCM clusters (surrogate RF),thal_7.0,0.022509462660179082
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),age,0.15494760652099854
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),trestbps,0.040465462058911765
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),chol,0.032319278247785244
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),thalach,0.19900027250257893
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),oldpeak,0.10915940924488049
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),ca,0.1208784686220725
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),sex,0.0037955523465492656
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),fbs,0.0056534708490588
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),exang,0.04924604506817013
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),cp_1.0,0.0029369128627249183
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),cp_2.0,0.015292614991915249
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),cp_3.0,0.006970028425682231
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),cp_4.0,0.03739492852097095
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),restecg_0.0,0.029052777446329222
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),restecg_1.0,0.00044692452173665954
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),restecg_2.0,0.02570761032706631
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),slope_1.0,0.05889061013638228
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),slope_2.0,0.043667599108804515
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),slope_3.0,0.0015229452130290104
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),thal_3.0,0.03883462791611238
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),thal_6.0,0.0020225381692317483
+Heart Disease (Cleveland),K-Means clusters (surrogate RF),thal_7.0,0.021794316899008716
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),age,0.12737118798596042
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),trestbps,0.031878515922933066
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),chol,0.028295537940688478
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),thalach,0.15975672508916597
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),oldpeak,0.11232115541408845
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),ca,0.09444900464765958
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),sex,0.012377525318610383
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),fbs,0.0065066109179051914
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),exang,0.04331096616919135
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),cp_1.0,0.004683792520615524
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),cp_2.0,0.01617512509110996
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),cp_3.0,0.011981751229909002
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),cp_4.0,0.04288809500644948
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),restecg_0.0,0.03260958272869194
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),restecg_1.0,0.0007828439894632457
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),restecg_2.0,0.027708150070891207
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),slope_1.0,0.0819135443624079
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),slope_2.0,0.056976313333665346
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),slope_3.0,0.0029649167337344948
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),thal_3.0,0.06202347258300087
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),thal_6.0,0.003817600383581201
+Heart Disease (Cleveland),AM-DE-IFCM clusters (surrogate RF),thal_7.0,0.03920758256027688
+New-Thyroid,Diagnosis (RF),t3_resin,0.06715304488573075
+New-Thyroid,Diagnosis (RF),total_thyroxine,0.3922499087299707
+New-Thyroid,Diagnosis (RF),total_triiodothyronine,0.14757575404796291
+New-Thyroid,Diagnosis (RF),basal_tsh,0.16975561407061787
+New-Thyroid,Diagnosis (RF),maximal_tsh_difference,0.22326567826571778
+New-Thyroid,IFCM clusters (surrogate RF),t3_resin,0.1682778937211267
+New-Thyroid,IFCM clusters (surrogate RF),total_thyroxine,0.17473841979789667
+New-Thyroid,IFCM clusters (surrogate RF),total_triiodothyronine,0.19904053262901825
+New-Thyroid,IFCM clusters (surrogate RF),basal_tsh,0.3506030651186346
+New-Thyroid,IFCM clusters (surrogate RF),maximal_tsh_difference,0.10734008873332387
+New-Thyroid,K-Means clusters (surrogate RF),t3_resin,0.17193613368986266
+New-Thyroid,K-Means clusters (surrogate RF),total_thyroxine,0.17644176218518257
+New-Thyroid,K-Means clusters (surrogate RF),total_triiodothyronine,0.19081566271533565
+New-Thyroid,K-Means clusters (surrogate RF),basal_tsh,0.3651521455651647
+New-Thyroid,K-Means clusters (surrogate RF),maximal_tsh_difference,0.0956542958444544
+New-Thyroid,AM-DE-IFCM clusters (surrogate RF),t3_resin,0.22252599275481652
+New-Thyroid,AM-DE-IFCM clusters (surrogate RF),total_thyroxine,0.18902805935149927
+New-Thyroid,AM-DE-IFCM clusters (surrogate RF),total_triiodothyronine,0.1845278092446531
+New-Thyroid,AM-DE-IFCM clusters (surrogate RF),basal_tsh,0.27684507439676087
+New-Thyroid,AM-DE-IFCM clusters (surrogate RF),maximal_tsh_difference,0.12707306425227025
+Dermatology,Diagnosis (RF),erythema,0.00578908323898611
+Dermatology,Diagnosis (RF),scaling,0.017609693252846302
+Dermatology,Diagnosis (RF),definite_borders,0.008516802714325603
+Dermatology,Diagnosis (RF),itching,0.025046180362710294
+Dermatology,Diagnosis (RF),koebner,0.06490973918217585
+Dermatology,Diagnosis (RF),polygonal_papules,0.03579684384624699
+Dermatology,Diagnosis (RF),follicular_papules,0.014937474502127962
+Dermatology,Diagnosis (RF),oral_mucosa,0.01839094987975649
+Dermatology,Diagnosis (RF),knee_elbow,0.028902969499340438
+Dermatology,Diagnosis (RF),scalp,0.018485552815363508
+Dermatology,Diagnosis (RF),melanin,0.03285848564580979
+Dermatology,Diagnosis (RF),eosinophils,0.006194748393581612
+Dermatology,Diagnosis (RF),pnl,0.044340981023697226
+Dermatology,Diagnosis (RF),papillary_fibrosis,0.07906363995569245
+Dermatology,Diagnosis (RF),exocytosis,0.028017801226281433
+Dermatology,Diagnosis (RF),acanthosis,0.00469295106219876
+Dermatology,Diagnosis (RF),hyperkeratosis,0.005210811282549425
+Dermatology,Diagnosis (RF),parakeratosis,0.007635028675036824
+Dermatology,Diagnosis (RF),clubbing,0.0855443989864846
+Dermatology,Diagnosis (RF),elongation,0.08300096182490821
+Dermatology,Diagnosis (RF),suprapapillary_thinning,0.08917226128384699
+Dermatology,Diagnosis (RF),spongiform_pustule,0.005737229740665034
+Dermatology,Diagnosis (RF),munro_microabscess,0.01902496531235219
+Dermatology,Diagnosis (RF),focal_hypergranulosis,0.029371852580306893
+Dermatology,Diagnosis (RF),granular_loss,0.021925645928515838
+Dermatology,Diagnosis (RF),basal_damage,0.0393130720105161
+Dermatology,Diagnosis (RF),spongiosis,0.04962915179984327
+Dermatology,Diagnosis (RF),saw_tooth,0.03426768944668617
+Dermatology,Diagnosis (RF),follicular_horn,0.01378364607992479
+Dermatology,Diagnosis (RF),perifollicular_parakeratosis,0.020754038883878112
+Dermatology,Diagnosis (RF),inflammatory_infiltrate,0.003978370349130616
+Dermatology,Diagnosis (RF),band_infiltrate,0.04565805312174698
+Dermatology,Diagnosis (RF),age,0.010120963919469952
+Dermatology,Diagnosis (RF),family_history,0.002317962172997209
+Dermatology,IFCM clusters (surrogate RF),erythema,0.006341979662238703
+Dermatology,IFCM clusters (surrogate RF),scaling,0.01609179075351972
+Dermatology,IFCM clusters (surrogate RF),definite_borders,0.0166350004744555
+Dermatology,IFCM clusters (surrogate RF),itching,0.00792628813910745
+Dermatology,IFCM clusters (surrogate RF),koebner,0.0018798455289881907
+Dermatology,IFCM clusters (surrogate RF),polygonal_papules,0.0031979896983112596
+Dermatology,IFCM clusters (surrogate RF),follicular_papules,0.00976405143109498
+Dermatology,IFCM clusters (surrogate RF),oral_mucosa,0.003049066353565909
+Dermatology,IFCM clusters (surrogate RF),knee_elbow,0.07844188626302002
+Dermatology,IFCM clusters (surrogate RF),scalp,0.061042602417137416
+Dermatology,IFCM clusters (surrogate RF),melanin,0.005813741981510733
+Dermatology,IFCM clusters (surrogate RF),eosinophils,0.0028494842690073986
+Dermatology,IFCM clusters (surrogate RF),pnl,0.010243578101873218
+Dermatology,IFCM clusters (surrogate RF),papillary_fibrosis,0.009094999234262002
+Dermatology,IFCM clusters (surrogate RF),exocytosis,0.060192288412273844
+Dermatology,IFCM clusters (surrogate RF),acanthosis,0.001984566759559196
+Dermatology,IFCM clusters (surrogate RF),hyperkeratosis,0.021064379235898146
+Dermatology,IFCM clusters (surrogate RF),parakeratosis,0.045939985340202244
+Dermatology,IFCM clusters (surrogate RF),clubbing,0.15843998270808854
+Dermatology,IFCM clusters (surrogate RF),elongation,0.10352941557374422
+Dermatology,IFCM clusters (surrogate RF),suprapapillary_thinning,0.18097866408399957
+Dermatology,IFCM clusters (surrogate RF),spongiform_pustule,0.019874884509821486
+Dermatology,IFCM clusters (surrogate RF),munro_microabscess,0.04155815216185669
+Dermatology,IFCM clusters (surrogate RF),focal_hypergranulosis,0.007480702600266195
+Dermatology,IFCM clusters (surrogate RF),granular_loss,0.010119351369376464
+Dermatology,IFCM clusters (surrogate RF),basal_damage,0.006227713496742291
+Dermatology,IFCM clusters (surrogate RF),spongiosis,0.06656741943279611
+Dermatology,IFCM clusters (surrogate RF),saw_tooth,0.006289347234160727
+Dermatology,IFCM clusters (surrogate RF),follicular_horn,0.005502179351245836
+Dermatology,IFCM clusters (surrogate RF),perifollicular_parakeratosis,0.00608693761259559
+Dermatology,IFCM clusters (surrogate RF),inflammatory_infiltrate,0.0032072224915166312
+Dermatology,IFCM clusters (surrogate RF),band_infiltrate,0.00701509056286191
+Dermatology,IFCM clusters (surrogate RF),age,0.011993770090652646
+Dermatology,IFCM clusters (surrogate RF),family_history,0.0035756426642492415
+Dermatology,K-Means clusters (surrogate RF),erythema,0.006062214221810253
+Dermatology,K-Means clusters (surrogate RF),scaling,0.011405716573185681
+Dermatology,K-Means clusters (surrogate RF),definite_borders,0.011147078776884046
+Dermatology,K-Means clusters (surrogate RF),itching,0.008442147518123671
+Dermatology,K-Means clusters (surrogate RF),koebner,0.015329771227534351
+Dermatology,K-Means clusters (surrogate RF),polygonal_papules,0.03603138234308455
+Dermatology,K-Means clusters (surrogate RF),follicular_papules,0.018648371550337238
+Dermatology,K-Means clusters (surrogate RF),oral_mucosa,0.019134165654840277
+Dermatology,K-Means clusters (surrogate RF),knee_elbow,0.03710480154610616
+Dermatology,K-Means clusters (surrogate RF),scalp,0.024555804002540184
+Dermatology,K-Means clusters (surrogate RF),melanin,0.03861410885017059
+Dermatology,K-Means clusters (surrogate RF),eosinophils,0.001963270541060423
+Dermatology,K-Means clusters (surrogate RF),pnl,0.017399908804419193
+Dermatology,K-Means clusters (surrogate RF),papillary_fibrosis,0.08398441697552717
+Dermatology,K-Means clusters (surrogate RF),exocytosis,0.02942056166780687
+Dermatology,K-Means clusters (surrogate RF),acanthosis,0.005285743969255408
+Dermatology,K-Means clusters (surrogate RF),hyperkeratosis,0.0266810703892173
+Dermatology,K-Means clusters (surrogate RF),parakeratosis,0.006927641210448063
+Dermatology,K-Means clusters (surrogate RF),clubbing,0.07444088520147162
+Dermatology,K-Means clusters (surrogate RF),elongation,0.08585338436133827
+Dermatology,K-Means clusters (surrogate RF),suprapapillary_thinning,0.08030849853223032
+Dermatology,K-Means clusters (surrogate RF),spongiform_pustule,0.005002624949059761
+Dermatology,K-Means clusters (surrogate RF),munro_microabscess,0.020417521254855298
+Dermatology,K-Means clusters (surrogate RF),focal_hypergranulosis,0.03738289042575581
+Dermatology,K-Means clusters (surrogate RF),granular_loss,0.05565909762417915
+Dermatology,K-Means clusters (surrogate RF),basal_damage,0.040374907682673884
+Dermatology,K-Means clusters (surrogate RF),spongiosis,0.06076184151560519
+Dermatology,K-Means clusters (surrogate RF),saw_tooth,0.038166673772456236
+Dermatology,K-Means clusters (surrogate RF),follicular_horn,0.01521543238471873
+Dermatology,K-Means clusters (surrogate RF),perifollicular_parakeratosis,0.02101374387468846
+Dermatology,K-Means clusters (surrogate RF),inflammatory_infiltrate,0.005839508271666113
+Dermatology,K-Means clusters (surrogate RF),band_infiltrate,0.0468419411650459
+Dermatology,K-Means clusters (surrogate RF),age,0.011518575589603022
+Dermatology,K-Means clusters (surrogate RF),family_history,0.0030642975723008405
+Dermatology,AM-DE-IFCM clusters (surrogate RF),erythema,0.01651142092973345
+Dermatology,AM-DE-IFCM clusters (surrogate RF),scaling,0.0221612308842932
+Dermatology,AM-DE-IFCM clusters (surrogate RF),definite_borders,0.024825817770950828
+Dermatology,AM-DE-IFCM clusters (surrogate RF),itching,0.024156937049710184
+Dermatology,AM-DE-IFCM clusters (surrogate RF),koebner,0.02648941160206819
+Dermatology,AM-DE-IFCM clusters (surrogate RF),polygonal_papules,0.03466653182647608
+Dermatology,AM-DE-IFCM clusters (surrogate RF),follicular_papules,0.008517178411442113
+Dermatology,AM-DE-IFCM clusters (surrogate RF),oral_mucosa,0.01875315144281343
+Dermatology,AM-DE-IFCM clusters (surrogate RF),knee_elbow,0.028493719463456548
+Dermatology,AM-DE-IFCM clusters (surrogate RF),scalp,0.02944910670967273
+Dermatology,AM-DE-IFCM clusters (surrogate RF),melanin,0.04062051416517578
+Dermatology,AM-DE-IFCM clusters (surrogate RF),eosinophils,0.009166794235310909
+Dermatology,AM-DE-IFCM clusters (surrogate RF),pnl,0.025608007322307842
+Dermatology,AM-DE-IFCM clusters (surrogate RF),papillary_fibrosis,0.03909231616106122
+Dermatology,AM-DE-IFCM clusters (surrogate RF),exocytosis,0.04005716578444903
+Dermatology,AM-DE-IFCM clusters (surrogate RF),acanthosis,0.016086668571253612
+Dermatology,AM-DE-IFCM clusters (surrogate RF),hyperkeratosis,0.02172735056658704
+Dermatology,AM-DE-IFCM clusters (surrogate RF),parakeratosis,0.032147320955134694
+Dermatology,AM-DE-IFCM clusters (surrogate RF),clubbing,0.07737240737264006
+Dermatology,AM-DE-IFCM clusters (surrogate RF),elongation,0.059867866765465357
+Dermatology,AM-DE-IFCM clusters (surrogate RF),suprapapillary_thinning,0.07477511745021084
+Dermatology,AM-DE-IFCM clusters (surrogate RF),spongiform_pustule,0.012150468139151315
+Dermatology,AM-DE-IFCM clusters (surrogate RF),munro_microabscess,0.028539865797253153
+Dermatology,AM-DE-IFCM clusters (surrogate RF),focal_hypergranulosis,0.03517755931654623
+Dermatology,AM-DE-IFCM clusters (surrogate RF),granular_loss,0.01798493532795293
+Dermatology,AM-DE-IFCM clusters (surrogate RF),basal_damage,0.04461672923928561
+Dermatology,AM-DE-IFCM clusters (surrogate RF),spongiosis,0.052771321798315105
+Dermatology,AM-DE-IFCM clusters (surrogate RF),saw_tooth,0.03466186223995473
+Dermatology,AM-DE-IFCM clusters (surrogate RF),follicular_horn,0.005939997667018716
+Dermatology,AM-DE-IFCM clusters (surrogate RF),perifollicular_parakeratosis,0.006827477567488262
+Dermatology,AM-DE-IFCM clusters (surrogate RF),inflammatory_infiltrate,0.016173738058122732
+Dermatology,AM-DE-IFCM clusters (surrogate RF),band_infiltrate,0.044758930726248515
+Dermatology,AM-DE-IFCM clusters (surrogate RF),age,0.026554836292809452
+Dermatology,AM-DE-IFCM clusters (surrogate RF),family_history,0.0032962423896401153
