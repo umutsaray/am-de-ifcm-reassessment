@@ -48,3 +48,12 @@ The primary across-dataset Friedman p-values (6 blocks, 9 configurations) are 0.
 ## Supervised reference and SHAP (v1.2.0)
 
 `scripts/08_supervised_shap.py` recomputes the IFCM, k-means and AM-DE-IFCM cluster labels with `src.runner`; every AM-DE-IFCM run is asserted to reproduce the archived pre-refinement objective (tolerance 1e-6) before its labels are explained. Random forests use fixed random_state, so the outputs in results/supervised_shap/ are deterministic for the pinned package versions.
+
+## Reviewer-style checks (v1.3.0)
+
+- **Full rerun of the archived baselines.** All 630 runs of the seven original configurations on Breast Cancer Wisconsin, Chronic Kidney Disease (corrected) and Parkinsons were repeated with `scripts/02_run_experiments.py` (output in `results/rerun_original/runs_all.csv`). Against `results/reference_baselines.csv`: maximum absolute difference 1.1e-16 in accuracy, 6.6e-17 in ARI, 8.3e-17 in NMI; maximum relative difference in the final objective 9.4e-16. The Parkinsons raw file was obtained from the official UCI archive and matched its SHA-256 in `data/SHA256SUMS`.
+- **SHADE / L-SHADE** (`scripts/11_shade_comparison.py`): 720 result rows (360 runs, each with and without refinement); every run used exactly 5000 objective evaluations (asserted in the class and in `tests/test_budget.py`). Gaps to IFCM are computed per seed against the archived IFCM run of the same seed.
+- **Parkinsons subject grouping** (`scripts/09_parkinsons_grouped.py`): 32 subject codes, each with a single diagnosis; the label vector of the processed matrix equals the raw `status` column row by row (asserted).
+- **Hesitation flagging** (`scripts/12_hesitation_flagging.py`): labels recomputed from the stored centres are asserted to equal the algorithm's labels before scores are computed.
+- **Run time** (`scripts/13_runtime.py`): single-threaded on an Intel Xeon 2.3 GHz cloud container (results/runtime/machine.txt); indicative only.
+- `pytest`: 12 passed (adds two SHADE budget tests).
