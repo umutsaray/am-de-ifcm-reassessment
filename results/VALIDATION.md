@@ -40,3 +40,7 @@ The primary across-dataset Friedman p-values (6 blocks, 9 configurations) are 0.
 - `scripts/03_statistics.py` output was byte-identical to `results/statistics/`. Tables 3 and 4 and every Family A/B/C/D value quoted in the manuscript were checked against these files.
 - `scripts/05_figures.py` reproduces Figures 1–3 from the archived tables.
 - `scripts/06_sensitivity.py` reproduces the independent preprocessing sensitivity replication of Section 4.6 run for run (spot checks on five runs agree to within 4e-13 in J); the archived 990 runs are in `results/sensitivity/`.
+
+## Parameter sensitivity of the success-rate rule (v1.1.0)
+
+`scripts/07_parameter_sensitivity.py` was run with 30 seeds on all six datasets (1620 runs, all with exactly 5000 evaluations). The default setting (w = 5, c = 1.22) reproduced the archived AM-DE-IFCM objective values of `runs_all.csv` to within 3e-12. All 54 setting-dataset combinations lowered mean J relative to fixed-F DE-IFCM; 53 were significant after Holm correction (exception: w = 10, c = 1.1 on Dermatology, p_Holm = 0.054).
