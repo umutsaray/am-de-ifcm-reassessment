@@ -1,15 +1,17 @@
-"""Equal-budget comparison with success-history adaptive DE (SHADE and L-SHADE) (reviewer-style check).
+"""Equal-budget comparison with success-history and success-rate adaptive DE (reviewer-style check).
 
-SHADE-IFCM and L-SHADE-IFCM (src/clustering/shade_ifcm.py) use the same encoding, bounds, initial
-population, objective and 5,000-evaluation budget as DE-IFCM and AM-DE-IFCM, on the same 30 seeds.
+Four comparators use the same encoding, bounds, initial population, objective and 5,000-evaluation budget
+as DE-IFCM and AM-DE-IFCM, on the same 30 seeds:
+  SHADE-IFCM and L-SHADE-IFCM (src/clustering/shade_ifcm.py),
+  jSO-IFCM and L-SHADE-SR-IFCM (L-SHADE with success-rate-based F; src/clustering/jso_ifcm.py).
 For each run the pre-refinement objective J, ARI, NMI and accuracy (Hungarian mapping) are recorded, and
-also those after IFCM refinement from the best SHADE centres (``-Refined``).
-Paired two-sided Wilcoxon tests (Holm within each dataset) compare J of SHADE and L-SHADE with
-AM-DE-IFCM and DE-IFCM, and ARI of SHADE and L-SHADE with AM-DE-IFCM, of L-SHADE with IFCM and of
-SHADE-Refined with IFCM (eight tests per dataset).
+also those after IFCM refinement from the best centres (``-Refined``).
+Paired two-sided Wilcoxon tests (16 per dataset, Holm-adjusted within each dataset) compare J with
+AM-DE-IFCM, DE-IFCM and L-SHADE-IFCM and ARI with AM-DE-IFCM and plain IFCM (see tests.csv).
 
 Usage:
     python scripts/11_shade_comparison.py [--workers 2] [--output results/shade]
+           [--algorithms jSO-IFCM L-SHADE-SR-IFCM] [--stats-only]
 """
 import argparse
 import sys
@@ -27,9 +29,13 @@ from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score
 from src.config import DATASETS, SEEDS, DE_IFCM_PARAMS, IFCM_PARAMS
 from src.clustering.cluster_label_mapping import map_clusters_to_labels
 from src.clustering.ifcm import IntuitionisticFuzzyCMeans
+from src.clustering.jso_ifcm import JSOIFCM
 from src.clustering.shade_ifcm import SHADEIFCM
 from src.data.prepare import load
 from src.metrics.classification_metrics import compute_classification_metrics
+
+
+VARIANTS = ("SHADE-IFCM", "L-SHADE-IFCM", "jSO-IFCM", "L-SHADE-SR-IFCM")
 
 
 def run(task):
@@ -37,12 +43,15 @@ def run(task):
     X, y = load(dataset)
     k = len(np.unique(y))
     t0 = time.perf_counter()
-    model = SHADEIFCM(n_clusters=k, m=2.0, population_size=DE_IFCM_PARAMS["population_size"],
-                      crossover_probability=DE_IFCM_PARAMS["crossover_probability"],
-                      mutation_scale=DE_IFCM_PARAMS["mutation_scale"],
-                      max_generations=DE_IFCM_PARAMS["max_generations"], random_state=seed,
-                      ifcm_alpha=IFCM_PARAMS["alpha"], ifcm_beta=IFCM_PARAMS["beta"],
-                      force_full_budget=True, lpsr=(variant == "L-SHADE-IFCM"))
+    common = dict(n_clusters=k, m=2.0, population_size=DE_IFCM_PARAMS["population_size"],
+                  crossover_probability=DE_IFCM_PARAMS["crossover_probability"],
+                  mutation_scale=DE_IFCM_PARAMS["mutation_scale"],
+                  max_generations=DE_IFCM_PARAMS["max_generations"], random_state=seed,
+                  ifcm_alpha=IFCM_PARAMS["alpha"], ifcm_beta=IFCM_PARAMS["beta"], force_full_budget=True)
+    if variant in ("SHADE-IFCM", "L-SHADE-IFCM"):
+        model = SHADEIFCM(**common, lpsr=(variant == "L-SHADE-IFCM"))
+    else:
+        model = JSOIFCM(**common, mode={"jSO-IFCM": "jso", "L-SHADE-SR-IFCM": "lshade_sr"}[variant])
     r = model.fit_predict(X)
     secs = time.perf_counter() - t0
     rows = []
@@ -76,12 +85,15 @@ def main():
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--output", type=Path, default=Path("results/shade"))
     ap.add_argument("--stats-only", action="store_true")
+    ap.add_argument("--algorithms", nargs="+", default=list(VARIANTS), choices=list(VARIANTS),
+                    help="variants to run; rows for other variants already in runs.csv are kept")
     a = ap.parse_args()
     a.output.mkdir(parents=True, exist_ok=True)
+    old = pd.read_csv(a.output / "runs.csv", float_precision="round_trip") if (a.output / "runs.csv").exists() else pd.DataFrame()
     if a.stats_only:
-        runs = pd.read_csv(a.output / "runs.csv")
+        runs = old
     else:
-        tasks = list(product(DATASETS, ("SHADE-IFCM", "L-SHADE-IFCM"), SEEDS))
+        tasks = list(product(DATASETS, a.algorithms, SEEDS))
         out = []
         with ProcessPoolExecutor(a.workers) as ex:
             for i, rows in enumerate(ex.map(run, tasks, chunksize=2)):
@@ -89,6 +101,9 @@ def main():
                 if i % 30 == 0:
                     print(i, rows[0], flush=True)
         runs = pd.DataFrame(out)
+        if len(old):
+            keep = ~old.algorithm.str.replace("-Refined", "", regex=False).isin(a.algorithms)
+            runs = pd.concat([old[keep], runs], ignore_index=True)
         runs.to_csv(a.output / "runs.csv", index=False)
 
     # Archived comparators: AM variants in runs_all.csv; the seven original configurations in
@@ -108,7 +123,7 @@ def main():
                              ari_mean=t.adjusted_rand.mean(), ari_sd=t.adjusted_rand.std(),
                              acc_mean=t.accuracy.mean()))
         def vec(name, col):
-            src = runs if "SHADE" in name else arch
+            src = runs if name.replace("-Refined", "") in VARIANTS else arch
             t = src[(src.dataset == d) & (src.algorithm == name)].set_index("seed").loc[list(SEEDS)]
             return t[col].to_numpy()
         block = []
@@ -117,7 +132,12 @@ def main():
                             ("SHADE-IFCM", "AM-DE-IFCM", "adjusted_rand"),
                             ("L-SHADE-IFCM", "AM-DE-IFCM", "adjusted_rand"),
                             ("L-SHADE-IFCM", "IFCM", "adjusted_rand"),
-                            ("SHADE-IFCM-Refined", "IFCM", "adjusted_rand")):
+                            ("SHADE-IFCM-Refined", "IFCM", "adjusted_rand"),
+                            ("jSO-IFCM", "AM-DE-IFCM", "J"), ("jSO-IFCM", "L-SHADE-IFCM", "J"),
+                            ("jSO-IFCM", "AM-DE-IFCM", "adjusted_rand"), ("jSO-IFCM", "IFCM", "adjusted_rand"),
+                            ("L-SHADE-SR-IFCM", "AM-DE-IFCM", "J"), ("L-SHADE-SR-IFCM", "L-SHADE-IFCM", "J"),
+                            ("L-SHADE-SR-IFCM", "AM-DE-IFCM", "adjusted_rand"),
+                            ("L-SHADE-SR-IFCM", "IFCM", "adjusted_rand")):
             x, z = vec(a_, col), vec(b_, col)
             diff = x - z
             p = 1.0 if np.allclose(diff, 0) else wilcoxon(x, z, zero_method="wilcox", method="approx").pvalue
@@ -130,8 +150,7 @@ def main():
     summ = pd.DataFrame(summ)
     ifj = arch[arch.algorithm == "IFCM"][["dataset", "seed", "J"]].rename(columns={"J": "J_ifcm"})
     gaps = []
-    for name, src in (("AM-DE-IFCM", arch), ("SHADE-IFCM", runs), ("L-SHADE-IFCM", runs),
-                      ("SHADE-IFCM-Refined", runs), ("L-SHADE-IFCM-Refined", runs)):
+    for name, src in [("AM-DE-IFCM", arch)] + [(v + suf, runs) for v in VARIANTS for suf in ("", "-Refined")]:
         t = src[src.algorithm == name].merge(ifj, on=["dataset", "seed"])
         t = t.assign(gap=100 * (t.J - t.J_ifcm) / t.J_ifcm)
         g = t.groupby("dataset").agg(gap_mean=("gap", "mean"), below_ifcm=("gap", lambda v: int((v < -1e-3).sum())))
