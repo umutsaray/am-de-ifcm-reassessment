@@ -1,0 +1,109 @@
+dataset,metric,algorithm,mean_rank
+Breast Cancer Wisconsin,accuracy,AM-DE-IFCM+D,5.3
+Breast Cancer Wisconsin,accuracy,AM-DE-IFCM+D-Refined,3.6166666666666667
+Breast Cancer Wisconsin,accuracy,DE-IFCM,6.4
+Breast Cancer Wisconsin,accuracy,DE-IFCM-Refined,3.6166666666666667
+Breast Cancer Wisconsin,accuracy,FCM,6.55
+Breast Cancer Wisconsin,accuracy,IFCM,3.6166666666666667
+Breast Cancer Wisconsin,accuracy,K-Means,7.833333333333333
+Breast Cancer Wisconsin,accuracy,PSO-IFCM,4.45
+Breast Cancer Wisconsin,accuracy,PSO-IFCM-Refined,3.6166666666666667
+Breast Cancer Wisconsin,adjusted_rand,AM-DE-IFCM+D,5.133333333333334
+Breast Cancer Wisconsin,adjusted_rand,AM-DE-IFCM+D-Refined,3.65
+Breast Cancer Wisconsin,adjusted_rand,DE-IFCM,6.366666666666666
+Breast Cancer Wisconsin,adjusted_rand,DE-IFCM-Refined,3.65
+Breast Cancer Wisconsin,adjusted_rand,FCM,6.65
+Breast Cancer Wisconsin,adjusted_rand,IFCM,3.65
+Breast Cancer Wisconsin,adjusted_rand,K-Means,7.933333333333334
+Breast Cancer Wisconsin,adjusted_rand,PSO-IFCM,4.316666666666666
+Breast Cancer Wisconsin,adjusted_rand,PSO-IFCM-Refined,3.65
+Chronic Kidney Disease (corrected),accuracy,AM-DE-IFCM+D,3.933333333333333
+Chronic Kidney Disease (corrected),accuracy,AM-DE-IFCM+D-Refined,3.9833333333333334
+Chronic Kidney Disease (corrected),accuracy,DE-IFCM,4.916666666666667
+Chronic Kidney Disease (corrected),accuracy,DE-IFCM-Refined,3.9833333333333334
+Chronic Kidney Disease (corrected),accuracy,FCM,7.816666666666666
+Chronic Kidney Disease (corrected),accuracy,IFCM,3.9833333333333334
+Chronic Kidney Disease (corrected),accuracy,K-Means,6.616666666666666
+Chronic Kidney Disease (corrected),accuracy,PSO-IFCM,5.783333333333333
+Chronic Kidney Disease (corrected),accuracy,PSO-IFCM-Refined,3.9833333333333334
+Chronic Kidney Disease (corrected),adjusted_rand,AM-DE-IFCM+D,3.933333333333333
+Chronic Kidney Disease (corrected),adjusted_rand,AM-DE-IFCM+D-Refined,3.9833333333333334
+Chronic Kidney Disease (corrected),adjusted_rand,DE-IFCM,4.916666666666667
+Chronic Kidney Disease (corrected),adjusted_rand,DE-IFCM-Refined,3.9833333333333334
+Chronic Kidney Disease (corrected),adjusted_rand,FCM,7.816666666666666
+Chronic Kidney Disease (corrected),adjusted_rand,IFCM,3.9833333333333334
+Chronic Kidney Disease (corrected),adjusted_rand,K-Means,6.616666666666666
+Chronic Kidney Disease (corrected),adjusted_rand,PSO-IFCM,5.783333333333333
+Chronic Kidney Disease (corrected),adjusted_rand,PSO-IFCM-Refined,3.9833333333333334
+Parkinsons,accuracy,AM-DE-IFCM+D,2.2666666666666666
+Parkinsons,accuracy,AM-DE-IFCM+D-Refined,5.0
+Parkinsons,accuracy,DE-IFCM,2.4833333333333334
+Parkinsons,accuracy,DE-IFCM-Refined,5.0
+Parkinsons,accuracy,FCM,7.733333333333333
+Parkinsons,accuracy,IFCM,5.0
+Parkinsons,accuracy,K-Means,8.833333333333334
+Parkinsons,accuracy,PSO-IFCM,3.683333333333333
+Parkinsons,accuracy,PSO-IFCM-Refined,5.0
+Parkinsons,adjusted_rand,AM-DE-IFCM+D,2.2333333333333334
+Parkinsons,adjusted_rand,AM-DE-IFCM+D-Refined,5.0
+Parkinsons,adjusted_rand,DE-IFCM,2.3
+Parkinsons,adjusted_rand,DE-IFCM-Refined,5.0
+Parkinsons,adjusted_rand,FCM,7.766666666666667
+Parkinsons,adjusted_rand,IFCM,5.0
+Parkinsons,adjusted_rand,K-Means,9.0
+Parkinsons,adjusted_rand,PSO-IFCM,3.7
+Parkinsons,adjusted_rand,PSO-IFCM-Refined,5.0
+Heart Disease (Cleveland),accuracy,AM-DE-IFCM+D,5.25
+Heart Disease (Cleveland),accuracy,AM-DE-IFCM+D-Refined,5.933333333333334
+Heart Disease (Cleveland),accuracy,DE-IFCM,6.0
+Heart Disease (Cleveland),accuracy,DE-IFCM-Refined,5.933333333333334
+Heart Disease (Cleveland),accuracy,FCM,4.866666666666666
+Heart Disease (Cleveland),accuracy,IFCM,5.266666666666667
+Heart Disease (Cleveland),accuracy,K-Means,2.45
+Heart Disease (Cleveland),accuracy,PSO-IFCM,3.3666666666666667
+Heart Disease (Cleveland),accuracy,PSO-IFCM-Refined,5.933333333333334
+Heart Disease (Cleveland),adjusted_rand,AM-DE-IFCM+D,5.15
+Heart Disease (Cleveland),adjusted_rand,AM-DE-IFCM+D-Refined,5.933333333333334
+Heart Disease (Cleveland),adjusted_rand,DE-IFCM,6.033333333333333
+Heart Disease (Cleveland),adjusted_rand,DE-IFCM-Refined,5.933333333333334
+Heart Disease (Cleveland),adjusted_rand,FCM,4.883333333333334
+Heart Disease (Cleveland),adjusted_rand,IFCM,5.233333333333333
+Heart Disease (Cleveland),adjusted_rand,K-Means,2.466666666666667
+Heart Disease (Cleveland),adjusted_rand,PSO-IFCM,3.433333333333333
+Heart Disease (Cleveland),adjusted_rand,PSO-IFCM-Refined,5.933333333333334
+New-Thyroid,accuracy,AM-DE-IFCM+D,6.6
+New-Thyroid,accuracy,AM-DE-IFCM+D-Refined,2.5166666666666666
+New-Thyroid,accuracy,DE-IFCM,8.283333333333333
+New-Thyroid,accuracy,DE-IFCM-Refined,2.5166666666666666
+New-Thyroid,accuracy,FCM,5.75
+New-Thyroid,accuracy,IFCM,2.8
+New-Thyroid,accuracy,K-Means,7.966666666666667
+New-Thyroid,accuracy,PSO-IFCM,6.05
+New-Thyroid,accuracy,PSO-IFCM-Refined,2.5166666666666666
+New-Thyroid,adjusted_rand,AM-DE-IFCM+D,6.55
+New-Thyroid,adjusted_rand,AM-DE-IFCM+D-Refined,2.5166666666666666
+New-Thyroid,adjusted_rand,DE-IFCM,8.283333333333333
+New-Thyroid,adjusted_rand,DE-IFCM-Refined,2.5166666666666666
+New-Thyroid,adjusted_rand,FCM,5.766666666666667
+New-Thyroid,adjusted_rand,IFCM,2.8
+New-Thyroid,adjusted_rand,K-Means,7.966666666666667
+New-Thyroid,adjusted_rand,PSO-IFCM,6.083333333333333
+New-Thyroid,adjusted_rand,PSO-IFCM-Refined,2.5166666666666666
+Dermatology,accuracy,AM-DE-IFCM+D,3.716666666666667
+Dermatology,accuracy,AM-DE-IFCM+D-Refined,4.95
+Dermatology,accuracy,DE-IFCM,4.15
+Dermatology,accuracy,DE-IFCM-Refined,5.083333333333333
+Dermatology,accuracy,FCM,8.383333333333333
+Dermatology,accuracy,IFCM,8.233333333333333
+Dermatology,accuracy,K-Means,1.8666666666666667
+Dermatology,accuracy,PSO-IFCM,3.9166666666666665
+Dermatology,accuracy,PSO-IFCM-Refined,4.7
+Dermatology,adjusted_rand,AM-DE-IFCM+D,3.8
+Dermatology,adjusted_rand,AM-DE-IFCM+D-Refined,4.983333333333333
+Dermatology,adjusted_rand,DE-IFCM,4.333333333333333
+Dermatology,adjusted_rand,DE-IFCM-Refined,5.183333333333334
+Dermatology,adjusted_rand,FCM,8.416666666666666
+Dermatology,adjusted_rand,IFCM,8.266666666666667
+Dermatology,adjusted_rand,K-Means,1.6333333333333333
+Dermatology,adjusted_rand,PSO-IFCM,3.6333333333333333
+Dermatology,adjusted_rand,PSO-IFCM-Refined,4.75
