@@ -60,7 +60,7 @@ def figure1(windows, out):
     for ax in axs[:, 0]:
         ax.set_ylabel("Mutation scale F")
     fig.tight_layout()
-    fig.savefig(out / "fig1_F_trajectory.png", dpi=300)
+    fig.savefig(out / "fig1_F_trajectory.png", dpi=600)
     plt.close(fig)
 
 
@@ -85,7 +85,7 @@ def figure2(runs, out):
     axs[0, 0].text(-0.45, -0.6, "IFCM solution", ha="left", va="top", fontsize=7.5, color=TXT2)
     axs[0, 0].set_ylim(-2.2, None)
     fig.tight_layout()
-    fig.savefig(out / "fig2_gap_to_ifcm.png", dpi=300)
+    fig.savefig(out / "fig2_gap_to_ifcm.png", dpi=600)
     plt.close(fig)
 
 
@@ -109,7 +109,7 @@ def figure3(runs, out):
                     xytext=(2120, -0.02), fontsize=7.5, color=TXT2,
                     arrowprops=dict(arrowstyle="-", color=TXT2, lw=0.8))
     fig.tight_layout(rect=(0, 0, 1, 0.92))
-    fig.savefig(out / "fig3_objective_vs_ari.png", dpi=300)
+    fig.savefig(out / "fig3_objective_vs_ari.png", dpi=600)
     plt.close(fig)
 
 
@@ -136,7 +136,7 @@ def figure4(profiles_path, out):
     h, l = axs[0].get_legend_handles_labels()
     fig.legend(h, l, ncol=3, fontsize=7.5, frameon=False, loc="upper center")
     fig.tight_layout(rect=(0, 0, 1, 0.93))
-    fig.savefig(out / "fig4_shap_profiles.png", dpi=300)
+    fig.savefig(out / "fig4_shap_profiles.png", dpi=600)
     plt.close(fig)
 
 
