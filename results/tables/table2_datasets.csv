@@ -1,0 +1,7 @@
+dataset,n,p,k,class_sizes,majority
+Breast Cancer Wisconsin,569,30,2,"0=357, 1=212",0.6274165202108963
+Chronic Kidney Disease (corrected),400,34,2,"0=250, 1=150",0.625
+Parkinsons,195,22,2,"0=48, 1=147",0.7538461538461538
+Heart Disease (Cleveland),297,22,2,"0=160, 1=137",0.5387205387205387
+New-Thyroid,215,5,3,"1=150, 2=35, 3=30",0.6976744186046512
+Dermatology,366,34,6,"1=112, 2=61, 3=72, 4=49, 5=52, 6=20",0.30601092896174864
