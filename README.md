@@ -36,6 +36,7 @@ python scripts/03_statistics.py --runs reproduced/runs_all.csv --output reproduc
 python scripts/04_tables.py --runs reproduced/runs_all.csv --windows reproduced/windows.csv --output reproduced/tables
 python scripts/05_figures.py --runs reproduced/runs_all.csv --windows reproduced/windows.csv --output reproduced/figures
 python scripts/06_sensitivity.py --output reproduced/sensitivity --workers 2
+python scripts/07_parameter_sensitivity.py --n-seeds 30 --workers 2 --output reproduced/parameter_sensitivity
 ```
 
 The serial runner writes a checkpoint after each complete dataset/configuration/seed triple. Use the same output directory to resume. The default schedule comprises 360 adaptive configurations on the original three datasets and 990 runs of all 11 configurations on the three added datasets. The 630 historical baseline measurements are supplied separately in results/reference_baselines.csv and joined by dataset, algorithm and seed. A fresh baseline run can be requested explicitly with --configs. For a serial full run allow approximately 0.5–2 hours on a recent server CPU, depending on numerical libraries and load. This is a planning estimate. The release check repeats three selected runs and the regression tests.
@@ -68,6 +69,7 @@ Paths for the three numbered CSVs below are relative to `results/tables/`. Run s
 | Figure 2 | Run-level percentage difference in J relative to plain IFCM on the same dataset and seed for DE, PSO and adaptive DE. Sources: results/runs_all.csv and results/reference_baselines.csv. |
 | Figure 3 | J versus ARI for Parkinsons and Dermatology, using the same two run tables. |
 | Section 4.5 | Five-fold held-out Hungarian mapping is reported in the Step 3 and Step 5 study archives. The release provides +D outlier counts and Spearman correlations in results/tables/stability.csv and trigger counts in results/tables/mechanism.csv. |
+| Section 4.7, Table 5 | `scripts/07_parameter_sensitivity.py` reruns AM-DE-IFCM over w ∈ {3, 5, 10} × c ∈ {1.1, 1.22, 1.5} on all six datasets with the 30 study seeds (1620 runs) and tests J against fixed-F DE-IFCM (Wilcoxon, Holm over the nine settings per dataset). Archived output: results/parameter_sensitivity/runs.csv and summary.csv. Table 5 reports 100 × (DE_J_mean − J_mean) / DE_J_mean. |
 | Section 4.6 | `scripts/06_sensitivity.py` rebuilds Heart Disease (Cleveland) and Dermatology with binary columns z-scored, reruns all 11 configurations over 30 seeds and repeats families A–D. Archived runs: results/sensitivity/runs_sensitivity.csv (990 runs; New-Thyroid is unchanged by this step and equals the primary runs); statistics and cluster occupancy in results/sensitivity/statistics/. `--stats-only` recomputes the statistics without rerunning. |
 
 `python scripts/05_figures.py` writes Figures 1–3 (300 dpi PNG) to results/figures/ from the archived tables; pass `--runs`/`--windows` to draw them from a reproduced run.
