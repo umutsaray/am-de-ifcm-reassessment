@@ -1,0 +1,8 @@
+Validation environment
+Python 3.12.16
+Debian GNU/Linux 13 (trixie)
+Kernel 6.18.64 (x86_64)
+CPU AMD EPYC 9V74 80-Core Processor
+Available logical CPUs 9
+OPENBLAS_NUM_THREADS=1
+OMP_NUM_THREADS=1
