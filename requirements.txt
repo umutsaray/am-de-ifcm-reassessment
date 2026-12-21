@@ -18,5 +18,8 @@ python-dateutil==4.0.0
 pytz==2026.6
 scikit-learn==1.8.0
 scipy==1.17.0
+shap==0.54.1
+slicer==0.0.8
 threadpoolctl==3.8.0
+tqdm==4.70.2
 tzdata==2026.6
