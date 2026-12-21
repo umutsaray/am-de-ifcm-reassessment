@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this software and the associated article when available."
 type: software
-title: "Does a Better Optimizer Yield a Better Diagnosis? An Equal-Budget Reassessment of Metaheuristic-Initialized Intuitionistic Fuzzy Clustering with Success-Rate Adaptive Differential Evolution"
+title: "Does a Better Optimizer Yield a Better Diagnosis? An Equal-Budget Reassessment of Metaheuristic-Initialized Intuitionistic Fuzzy Clustering for Patient Stratification"
 authors:
   - family-names: Saray
     given-names: Umut

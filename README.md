@@ -1,4 +1,4 @@
-# Does a Better Optimizer Yield a Better Diagnosis? An Equal-Budget Reassessment of Metaheuristic-Initialized Intuitionistic Fuzzy Clustering with Success-Rate Adaptive Differential Evolution
+# Does a Better Optimizer Yield a Better Diagnosis? An Equal-Budget Reassessment of Metaheuristic-Initialized Intuitionistic Fuzzy Clustering for Patient Stratification
 
 This repository compares success-rate adaptive differential evolution with seven reference clustering methods on six medical datasets. It reports the IFCM objective before local refinement, external agreement with diagnostic labels, and variability across 30 paired seeds. The manuscript is under review. Citation information will be updated after acceptance.
 
