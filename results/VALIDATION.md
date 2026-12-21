@@ -57,3 +57,10 @@ The primary across-dataset Friedman p-values (6 blocks, 9 configurations) are 0.
 - **Hesitation flagging** (`scripts/12_hesitation_flagging.py`): labels recomputed from the stored centres are asserted to equal the algorithm's labels before scores are computed.
 - **Run time** (`scripts/13_runtime.py`): single-threaded on an Intel Xeon 2.3 GHz cloud container (results/runtime/machine.txt); indicative only.
 - `pytest`: 12 passed (adds two SHADE budget tests).
+
+## jSO and success-rate L-SHADE (v1.3.1)
+
+- `src/clustering/jso_ifcm.py` adds jSO-IFCM and L-SHADE-SR-IFCM; `scripts/11_shade_comparison.py --algorithms jSO-IFCM L-SHADE-SR-IFCM` appended their 360 runs (720 rows) to `results/shade/runs.csv`. The 720 SHADE/L-SHADE rows of v1.3.0 are unchanged (exact equality checked).
+- The Holm family in `tests.csv` now has 16 tests per dataset (was 8), so Holm-adjusted p values of the earlier SHADE comparisons are larger than in v1.3.0; the manuscript reports the 16-test values.
+- `scripts/13_runtime.py --configs jSO-IFCM L-SHADE-SR-IFCM` appended run times measured on the same machine; earlier rows are unchanged.
+- `pytest`: 13 passed.
