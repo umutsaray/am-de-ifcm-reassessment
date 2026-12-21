@@ -45,7 +45,7 @@ python scripts/12_hesitation_flagging.py --output reproduced/hesitation
 python scripts/13_runtime.py --output reproduced/runtime
 ```
 
-Scripts 09–13 (release v1.3.0) answer reviewer-style checks; 09 needs `data/raw/parkinsons.data` for the subject codes. To rerun the seven original configurations on the three original datasets instead of using `results/reference_baselines.csv`, run `python scripts/02_run_experiments.py --datasets "Breast Cancer Wisconsin" "Chronic Kidney Disease (corrected)" Parkinsons --configs K-Means FCM IFCM DE-IFCM DE-IFCM-Refined PSO-IFCM PSO-IFCM-Refined`.
+Scripts 09–13 (releases v1.3.0–v1.3.1) answer reviewer-style checks; 09 needs `data/raw/parkinsons.data` for the subject codes. To rerun the seven original configurations on the three original datasets instead of using `results/reference_baselines.csv`, run `python scripts/02_run_experiments.py --datasets "Breast Cancer Wisconsin" "Chronic Kidney Disease (corrected)" Parkinsons --configs K-Means FCM IFCM DE-IFCM DE-IFCM-Refined PSO-IFCM PSO-IFCM-Refined`.
 
 The serial runner writes a checkpoint after each complete dataset/configuration/seed triple. Use the same output directory to resume. The default schedule comprises 360 adaptive configurations on the original three datasets and 990 runs of all 11 configurations on the three added datasets. The 630 historical baseline measurements are supplied separately in results/reference_baselines.csv and joined by dataset, algorithm and seed. A fresh baseline run can be requested explicitly with --configs. For a serial full run allow approximately 0.5–2 hours on a recent server CPU, depending on numerical libraries and load. This is a planning estimate. The release check repeats three selected runs and the regression tests.
 
@@ -62,6 +62,8 @@ The serial runner writes a checkpoint after each complete dataset/configuration/
 | PSO-IFCM | 50 particles, inertia 0.7, cognitive and social coefficients 1.5 each |
 | SHADE-IFCM | current-to-pbest/1 with archive (≤ current population), success-history memory H = 50, p ~ U[2/Np, 0.2], midpoint bound repair |
 | L-SHADE-IFCM | As SHADE with linear population reduction 50 → 4 over the budget, H = 6, p = 0.11 |
+| jSO-IFCM | L-SHADE-type with H = 5 (M_F = 0.3, M_CR = 0.8, last slot fixed at 0.9), weighted current-to-pbest (Fw = 0.7F/0.8F/1.2F), p 0.25 → 0.125, early CR/F bounds, population 50 → 4 |
+| L-SHADE-SR-IFCM | L-SHADE with F ~ Cauchy(SR^(1/4), 0.1), SR = success fraction of the previous generation (Stanovov and Semenkin, 2024) |
 | Optimizer budget | 5,000 evaluations including initialization. Local refinement iterations reported separately from this budget |
 
 ## Manuscript mapping
@@ -82,7 +84,7 @@ Paths for the three numbered CSVs below are relative to `results/tables/`. Run s
 | Section 4.8, Table 5, Figure 4 | `scripts/08_supervised_shap.py` trains a random forest (500 trees) on the diagnosis (5 × 5 repeated stratified CV) and surrogate random forests on the IFCM, k-means (seed 42) and AM-DE-IFCM (30 seeds) cluster labels, computes normalized mean \|SHAP\| profiles with TreeExplainer and compares them with the diagnosis profile (Spearman, top-5 overlap). Output: results/supervised_shap/. Figure 4 is drawn by `scripts/05_figures.py` from shap_profiles.csv. |
 | Section 4.7, Table S1 | `scripts/07_parameter_sensitivity.py` reruns AM-DE-IFCM over w ∈ {3, 5, 10} × c ∈ {1.1, 1.22, 1.5} on all six datasets with the 30 study seeds (1620 runs) and tests J against fixed-F DE-IFCM (Wilcoxon, Holm over the nine settings per dataset). Archived output: results/parameter_sensitivity/runs.csv and summary.csv. Table 5 reports 100 × (DE_J_mean − J_mean) / DE_J_mean. |
 | Section 4.8 (Parkinsons, subject-grouped) | `scripts/09_parkinsons_grouped.py` repeats the random-forest reference and surrogate fidelity with StratifiedGroupKFold over the 32 subject codes. Output: results/supervised_shap/parkinsons_subject_grouped.csv. |
-| Section 4.9, Table 6 | `scripts/11_shade_comparison.py` runs SHADE-IFCM and L-SHADE-IFCM (src/clustering/shade_ifcm.py), with and without IFCM refinement, on all six datasets and 30 seeds (360 runs). Outputs: results/shade/runs.csv, summary.csv (mean J, ARI, gap to IFCM, runs below IFCM) and tests.csv (8 Holm-adjusted Wilcoxon tests per dataset). |
+| Section 4.9, Table 6 | `scripts/11_shade_comparison.py` runs SHADE-IFCM and L-SHADE-IFCM (src/clustering/shade_ifcm.py) and jSO-IFCM and L-SHADE-SR-IFCM (src/clustering/jso_ifcm.py), with and without IFCM refinement, on all six datasets and 30 seeds (720 runs). Outputs: results/shade/runs.csv, summary.csv (mean J, ARI, gap to IFCM, runs below IFCM) and tests.csv (16 Holm-adjusted Wilcoxon tests per dataset). |
 | Section 4.10, Table S2 | `scripts/10_k_selection.py`: k = 2..8 for IFCM and k-means, silhouette and Xie–Beni selection. Outputs: results/k_selection/. |
 | Section 4.10, Table S3 | `scripts/12_hesitation_flagging.py`: AUROC of hesitation and membership scores for mis-mapped patients. Output: results/hesitation/flagging.csv. |
 | Section 4.10, Table S4 | `scripts/13_runtime.py`: median wall-clock seconds per run (five seeds, single thread). Outputs: results/runtime/ (machine.txt records the platform). |
