@@ -3,6 +3,7 @@
 Figure 1  Mutation scale F chosen by the success-rate rule (AM-DE-IFCM), median and IQR per generation.
 Figure 2  Relative gap of each run's objective J to the plain IFCM objective (DE / PSO / AM-DE).
 Figure 3  Final IFCM objective versus ARI on Parkinsons and Dermatology.
+Figure 4  Normalized mean |SHAP| of the diagnosis model and of cluster surrogates (needs scripts/08 output).
 
 Usage:
     python scripts/05_figures.py [--runs results/runs_all.csv] [--baselines results/reference_baselines.csv]
@@ -112,11 +113,39 @@ def figure3(runs, out):
     plt.close(fig)
 
 
+def figure4(profiles_path, out):
+    """Normalized mean |SHAP| of the diagnosis model and of the cluster surrogates (Parkinsons, Dermatology)."""
+    prof = pd.read_csv(profiles_path)
+    series = [("Diagnosis (RF)", "Diagnosis model", C1),
+              ("IFCM clusters (surrogate RF)", "IFCM clusters", C2),
+              ("AM-DE-IFCM clusters (surrogate RF)", "AM-DE-IFCM clusters", C3)]
+    fig, axs = plt.subplots(1, 2, figsize=(7.2, 4.0))
+    for ax, ds in zip(axs, ["Parkinsons", "Dermatology"]):
+        d = prof[prof.dataset == ds]
+        top = (d[d.model == "Diagnosis (RF)"].sort_values("importance", ascending=False).feature.head(8).tolist())
+        y = np.arange(len(top))[::-1]
+        h = 0.26
+        for i, (model, label, col) in enumerate(series):
+            v = d[d.model == model].set_index("feature").importance.reindex(top).to_numpy()
+            ax.barh(y + (1 - i) * h, v, height=h, color=col, label=label, lw=0)
+        ax.set_yticks(y)
+        ax.set_yticklabels([t.replace("_", " ") for t in top], fontsize=7.5)
+        ax.set_title(ds, fontsize=9, color=TXT)
+        ax.set_xlabel("Normalized mean |SHAP|")
+        ax.grid(axis="x", color=GRID, lw=0.8)
+    h, l = axs[0].get_legend_handles_labels()
+    fig.legend(h, l, ncol=3, fontsize=7.5, frameon=False, loc="upper center")
+    fig.tight_layout(rect=(0, 0, 1, 0.93))
+    fig.savefig(out / "fig4_shap_profiles.png", dpi=300)
+    plt.close(fig)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--runs", default="results/runs_all.csv")
     ap.add_argument("--baselines", default="results/reference_baselines.csv")
     ap.add_argument("--windows", default="results/windows.csv")
+    ap.add_argument("--shap", default="results/supervised_shap/shap_profiles.csv")
     ap.add_argument("--output", type=Path, default=Path("results/figures"))
     a = ap.parse_args()
     a.output.mkdir(parents=True, exist_ok=True)
@@ -124,6 +153,8 @@ def main():
     figure1(pd.read_csv(a.windows, float_precision="round_trip"), a.output)
     figure2(runs, a.output)
     figure3(runs, a.output)
+    if Path(a.shap).exists():
+        figure4(a.shap, a.output)
     print(f"Figures written to {a.output}")
 
 
